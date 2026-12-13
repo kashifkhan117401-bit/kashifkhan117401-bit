@@ -87,16 +87,13 @@
 
 ## ☄ ID Card
 
-<div align="center">
-
-
 <!-- Contribution Activity Graph -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kashifkhan117401-bit&bg_color=0A101F&color=22D3EE&line=22D3EE&point=A78BFA&text_color=94A3B8&title_color=22D3EE&area=true&area_color=0A101F&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kashifkhan117401-bit&bg_color=FFFFFF&color=0891B2&line=0891B2&point=7C3AED&text_color=0F172A&title_color=0891B2&area=true&area_color=FFFFFF&hide_border=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kashifkhan117401-bit&bg_color=0A101F&color=22D3EE&line=22D3EE&point=A78BFA&text_color=94A3B8&title_color=22D3EE&area=true&area_color=0A101F&hide_border=true" width="100%" alt="Kashif's Contribution Activity Graph" />
-</picture>
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kashifkhan117401-bit&bg_color=0A101F&color=22D3EE&line=22D3EE&point=A78BFA&text_color=94A3B8&title_color=22D3EE&area=true&area_color=0A101F&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kashifkhan117401-bit&bg_color=FFFFFF&color=0891B2&line=0891B2&point=7C3AED&text_color=0F172A&title_color=0891B2&area=true&area_color=FFFFFF&hide_border=true" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=kashifkhan117401-bit&bg_color=0A101F&color=22D3EE&line=22D3EE&point=A78BFA&text_color=94A3B8&title_color=22D3EE&area=true&area_color=0A101F&hide_border=true" width="100%" alt="Kashif's Contribution Activity Graph" />
+  </picture>
 </div>
 
 
