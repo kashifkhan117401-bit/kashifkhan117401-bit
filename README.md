@@ -9,6 +9,46 @@
 
 <div align="center">
 
+<details>
+<summary>🌀 Spiral</summary>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/spiral-dark.svg">
+  <img alt="spiral dot portrait" width="392" src="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/spiral-light.svg">
+</picture>
+</details>
+
+<details>
+<summary>✨ Scatter</summary>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/scatter-dark.svg">
+  <img alt="scatter dot portrait" width="392" src="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/scatter-light.svg">
+</picture>
+</details>
+
+<details>
+<summary>↔️ Sliding rows</summary>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/rows-dark.svg">
+  <img alt="rows dot portrait" width="392" src="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/rows-light.svg">
+</picture>
+</details>
+
+<details>
+<summary>⏺️ Still dots</summary>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/still-dark.svg">
+  <img alt="still dot portrait" width="392" src="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/still-light.svg">
+</picture>
+</details>
+
+</div>
+
+<div align="center">
+
 [![Download Resume](https://img.shields.io/badge/Download%20Resume-📥-2ea44f?style=for-the-badge)](https://github.com/kashifkhan117401-bit/kashifkhan117401-bit/raw/4a92de87427587507bcf89bad877a8e59a246e78/Kashif_Hafeez_CV.pdf)
 </div>
 
