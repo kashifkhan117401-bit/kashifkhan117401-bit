@@ -7,6 +7,15 @@
   <img alt="Kashif Hafeez" src="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/light.svg">
 </picture>
 
+<details>
+<summary>🌓 Light / Dark</summary>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/light.svg">
+  <img alt="Banner in the other theme" src="https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/main/dark.svg">
+</picture>
+</details>
+
 <div align="center">
 
 [![Download Resume](https://img.shields.io/badge/Download%20Resume-📥-2ea44f?style=for-the-badge)](https://github.com/kashifkhan117401-bit/kashifkhan117401-bit/raw/4a92de87427587507bcf89bad877a8e59a246e78/Kashif_Hafeez_CV.pdf)
