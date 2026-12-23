@@ -15,7 +15,7 @@
 
 <div align="center">
 
-### <p align="center" height="300px">
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&duration=5500&pause=1000&color=F7942B&center=true&width=435&lines=%F0%9F%91%8B+Hey+There!+I+am+Kashif+Hafeez;%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+AI+Developer;%E2%9A%9B%EF%B8%8F+React.js+Developer;%E2%98%81%EF%B8%8F+Knowledgeable+in+Deep+Learning;%E2%9A%A1+Studying+Artificial+Intelligence" alt="Hey There! I am Kashif Hafeez, AI Developer, React.js Developer, Knowledgeable Deep Learning, Studying Artificial Intelligence" />
 </p>
 
@@ -35,7 +35,7 @@
   <img width="49%" src="https://github-readme-stats-sigma-rosy-28.vercel.app/api/top-langs/?username=kashifkhan117401-bit&layout=compact&langs_count=10&hide_border=true&title_color=0891B2&text_color=0F172A&bg_color=FFFFFF&card_width=500" alt="Top languages" />
 </picture>
 
-</div
+</div>
 
 
 <!-- ===== TECH STACK SVG BADGES ===== -->
@@ -86,7 +86,7 @@
 <br/>
 
 ## ☄ ID Card
-[![Id Card](https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/0674904e576c2c0946f05f0700faac4817b7e289/kashif-id-card.svg)
+![ID Card](https://raw.githubusercontent.com/kashifkhan117401-bit/kashifkhan117401-bit/0674904e576c2c0946f05f0700faac4817b7e289/kashif-id-card.svg)
 
 <!-- ===== SOCIAL BADGES ===== -->
 <br/>
