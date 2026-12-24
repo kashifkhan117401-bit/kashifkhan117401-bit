@@ -49,7 +49,7 @@
 
 <div align="center">
 
-[![Download Resume](https://img.shields.io/badge/Download%20Resume-📥-2ea44f?style=for-the-badge)](https://github.com/kashifkhan117401-bit/kashifkhan117401-bit/blob/main/Kashif_Hafeez_CV.pdf)
+[📄 Download my CV](https://github.com/kashifkhan117401-bit/kashifkhan117401-bit/raw/main/Kashif_Hafeez_CV.pdf)
 </div>
 
 
